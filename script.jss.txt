@@ -1,0 +1,7 @@
+// Simple contact form handler (no backend, just simulates sending)
+document.getElementById("contact-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+    // You can add validation here
+    document.getElementById("form-message").textContent = "Thank you for reaching out! I'll respond soon.";
+    this.reset();
+});

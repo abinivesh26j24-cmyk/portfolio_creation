@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">My Portfolio</div>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#case-study">Case Study</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <header>
+        <h1>Hi, I'm [Your Name]</h1>
+        <p>Web Developer | CSS, JS, HTML Enthusiast</p>
+    </header>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Brief introduction about yourself, your passion for frontend technologies, and what sets you apart.
+        </p>
+    </section>
+    <section id="case-study">
+        <h2>Case Study: [Project Title]</h2>
+        <div class="case-study-card">
+            <img src="project-screenshot.png" alt="Project Screenshot">
+            <div>
+                <h3>Project Overview</h3>
+                <p>Describe the problem, your approach, and the final outcome.</p>
+                <h4>Tech Stack</h4>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript (ES6+)</li>
+                </ul>
+                <h4>Key Features</h4>
+                <ul>
+                    <li>Responsive design</li>
+                    <li>Interactive components</li>
+                    <li>Clean, semantic markup</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-list">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Responsive Design</span>
+            <span>UI/UX</span>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact</h2>
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <div id="form-message"></div>
+    </section>
+    <footer>
+        <p>&copy; 2025 [Your Name]. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
